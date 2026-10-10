@@ -2,7 +2,7 @@
 
 Here you'll find a brief overview of the website's features as well as brief documentation.
 
-Here are some links to help to get you started:
+Here are some links to help you get started:
 
 1. [Playing a playlist](01.-Playing-a-playlist)
 2. [Managing playlists](02.-Managing-playlists)
