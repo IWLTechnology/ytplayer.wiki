@@ -1,5 +1,12 @@
 It is possible to add, delete and rearrange videos in a custom playlist only.
 
+# Making a custom playlist
+
+You can create a custom playlist on the home screen by either clicking the "Make a new custom playlist" button, or by right-clicking an existing playlist and then choosing "Copy playlist".
+
+A custom playlist is a playlist which comes with several special features. You can edit a custom playlist by adding videos, deleting videos or rearranging their order.
+
+
 # Adding videos:
 
 To add videos to a custom playlist, enter player mode and then click the menu button (). Select "Import videos" from the menu.  
