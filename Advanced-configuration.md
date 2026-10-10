@@ -1,6 +1,6 @@
-# Here are some features for advanced users.
+Here are some features for advanced users.
 
-## URL Configuration
+# URL Configuration
 It is possible to force set some confguration flags of YTPlayer via the page URL.
 
 Current options include:
@@ -17,9 +17,9 @@ An example of a url:
 
 These URLs can be generated automatially by simply right-clicking a playlist on the home page and selecting <code>Generate a quick link</code>.
 
-## Experimental features
+# Experimental features
 
-### Always play
+## Always play
 This is a hidden, experimental feature, identifier <code>localData.settings.alwaysPlay</code>. 
 
 It enables automatic restarting of YouTube videos after you have gone offline and back online again, and force-plays or force-pauses the video on state change, meaning that you can only pause or play videos by using the controls bar.
